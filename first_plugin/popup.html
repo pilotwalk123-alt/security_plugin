@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Security Daily Digest</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>🛡️ Security Daily Digest</h1>
+      <div id="date" class="muted"></div>
+    </div>
+    <button id="historyBtn" class="btn" title="All past digests">History</button>
+  </header>
+
+  <nav id="tabs"></nav>
+
+  <main id="content">
+    <div class="loading"><div class="spinner"></div>Fetching today's digest…</div>
+  </main>
+
+  <div id="status" class="status" hidden></div>
+
+  <footer>
+    <label class="toggle"><input type="checkbox" id="saveToggle"> Save files to Downloads/SecurityDigest</label>
+    <div class="actions">
+      <button id="freshBtn" class="link" title="Replace today's items with new ones (current ones stay in History)">Get fresh items</button>
+      <button id="folderBtn" class="link">Open folder</button>
+      <button id="saveBtn" class="link">Save now</button>
+    </div>
+  </footer>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+{
+  "manifest_version": 3,
+  "name": "Security Daily Digest",
+  "version": "1.0.0",
+  "description": "Every day: 10 security news, 5 research articles, 2 famous exploited CVEs and 2 famous breaches. Never repeats an item. Saves each day's links to files.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "Security Daily Digest",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": [
+    "storage",
+    "unlimitedStorage",
+    "alarms",
+    "downloads",
+    "downloads.ui",
+    "offscreen"
+  ],
+  "host_permissions": [
+    "https://feeds.feedburner.com/*",
+    "https://www.bleepingcomputer.com/*",
+    "https://krebsonsecurity.com/*",
+    "https://www.securityweek.com/*",
+    "https://www.darkreading.com/*",
+    "https://therecord.media/*",
+    "https://portswigger.net/*",
+    "https://googleprojectzero.blogspot.com/*",
+    "https://security.googleblog.com/*",
+    "https://blog.trailofbits.com/*",
+    "https://unit42.paloaltonetworks.com/*",
+    "https://research.checkpoint.com/*",
+    "https://securelist.com/*",
+    "https://blog.talosintelligence.com/*",
+    "https://labs.watchtowr.com/*",
+    "https://www.cisa.gov/*",
+    "https://raw.githubusercontent.com/*",
+    "https://haveibeenpwned.com/*"
+  ]
+}

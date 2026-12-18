@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Security Digest — History</title>
+  <style id="sharedCss"></style>
+  <style>
+    .tools { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 6px; }
+    .tools button, .tools label {
+      padding: 6px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--card);
+      color: var(--text); cursor: pointer; font-size: 13px;
+    }
+    .tools input[type=file] { display: none; }
+    #msg { color: var(--muted); font-size: 12px; min-height: 18px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="tools">
+      <button id="fresh">Get fresh items for today</button>
+      <button id="save">Save files now</button>
+      <button id="folder">Open save folder</button>
+      <button id="export">Download history.json</button>
+      <label>Import history.json<input type="file" id="import" accept=".json,application/json"></label>
+    </div>
+    <div id="msg"></div>
+    <div id="app"></div>
+  </div>
+  <script type="module" src="history.js"></script>
+</body>
+</html>
